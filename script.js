@@ -67,7 +67,7 @@ async function loadReleases() {
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('[data-year]').forEach((n) => { n.textContent = new Date().getFullYear(); });
 
-  const targets = document.querySelectorAll('.section__head, .feature, .showcase, .download, .releases');
+  const targets = document.querySelectorAll('.section__head, .feature, .showcase, .latest, .download, .releases');
   targets.forEach((t) => t.classList.add('reveal'));
   const observer = new IntersectionObserver((entries) => {
     for (const entry of entries) {
